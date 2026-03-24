@@ -1,9 +1,9 @@
 ## Hi there 👋
-Hi! I’m saqlain, an aspiring Full Stack Developer & Data Scientist. I love building web applications, exploring data, and improving my coding skills. I’m currently focused on React, Node.js, Python, and Machine Learning.
+Hi! I’m saqlain, a passionate Frontend Developer. I love turning designs into interactive, responsive, and user-friendly websites. I’m currently focused on React, JavaScript, HTML, and CSS.
 
-🔭 I’m currently building full-stack projects and learning advanced data science techniques
-🌱 I’m learning DevOps, cloud deployment, and ML pipelines
-💡 I enjoy creating projects that solve real-world problems
+🔭 Currently building frontend projects and improving UI/UX skills
+🌱 Learning modern frontend frameworks, animations, and performance optimization
+💡 Enjoy creating projects that are both functional and visually appealing
 ⚡ Fun fact: I’m a gym enthusiast 💪 and love self-improvement
 💻 Skills
 
